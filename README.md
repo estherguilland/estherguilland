@@ -5,7 +5,6 @@
 name: Esther Guilland
 located_in: Helsinki, Finland
 current_job: Software development
-current_position: Scrum Master
 
 fields_of_interests:
   [
